@@ -80,7 +80,7 @@
     <div class="relative w-full h-52 sm:h-72 md:h-80 bg-gradient-to-br from-slate-800 via-slate-900 to-purple-950 overflow-hidden">
       <img
         id="coverPhotoImg"
-        src="https://ibb.co/LhrTJCY1"
+        src=""
         alt="মজনু মিয়া কভার ফটো"
         class="w-full h-full object-cover object-center transition-transform duration-500 hover:scale-105"
       />
@@ -94,7 +94,7 @@
         <div class="relative w-28 h-28 sm:w-36 sm:h-36 rounded-full p-1 bg-gradient-to-tr from-amber-500 via-rose-500 to-blue-500 shadow-2xl shrink-0">
           <img
             id="profileAvatarImg"
-            src="https://ibb.co/LhrTJCY1"
+            src=""
             alt="মজনু মিয়া প্রোফাইল ফটো"
             class="w-full h-full rounded-full object-cover border-4 border-surface bg-slate-800"
           />
@@ -136,7 +136,7 @@
     <div class="grid grid-cols-2 md:grid-cols-4 border-t border-white/10 bg-night/50">
       <div class="p-4 sm:p-5 text-center border-r border-b md:border-b-0 border-white/10">
         <div id="totalFollowers" class="text-lg sm:text-2xl font-bold gold-gradient-text">
-          70.00 মিলিয়ন
+          ১০০.০০ মিলিয়ন
         </div>
         <div class="text-xs sm:text-sm text-slate-400 mt-1">মোট ফলোয়ার</div>
       </div>
@@ -194,9 +194,8 @@
   <script>
     // =====================================================================
     // >>> [UNIQUE_PHOTO_LINK_START] <<<
-    // নিচের 'REPLACE_WITH_YOUR_UNIQUE_PHOTO_URL_HERE' অংশটি মুছে আপনার নিজের ফটোর লিংক বসান
-    // (অথবা GitHub ফোল্ডারে ছবি রাখলে যেমন './mojnu-photo.jpg' লিখুন)
-    const UNIQUE_PHOTO_LINK = "https://drive.google.com/file/d/1PZSu5kFsSOzXTJex7ou1M_BvBne1_IZa/view?usp=drive_link";
+    // আপনার পাঠানো ছবি (IMG_20241228_140632.jpg) প্রোফাইল ও কভার ফটো হিসেবে সেট করা হয়েছে
+    const UNIQUE_PHOTO_LINK = "./IMG_20241228_140632.jpg";
     // >>> [UNIQUE_PHOTO_LINK_END] <<<
     // =====================================================================
 
@@ -678,12 +677,12 @@
         btn.className = "w-full sm:w-auto bg-card border border-emerald-500 text-emerald-400 font-semibold px-6 py-2.5 rounded-full text-sm sm:text-base flex items-center justify-center gap-2 transition cursor-pointer";
         icon.textContent = "✓";
         text.textContent = "ফলো করা হচ্ছে";
-        followerEl.textContent = "২৫০.০০ বিলিয়ন (+১)";
+        followerEl.textContent = "১০০.০০ মিলিয়ন (+১)";
       } else {
         btn.className = "w-full sm:w-auto bg-gradient-to-r from-blue-600 to-blue-500 hover:from-blue-500 hover:to-blue-400 text-white font-semibold px-6 py-2.5 rounded-full text-sm sm:text-base shadow-lg shadow-blue-500/30 flex items-center justify-center gap-2 transition transform active:scale-95 cursor-pointer";
         icon.textContent = "➕";
         text.textContent = "ফলো করুন";
-        followerEl.textContent = "২৫০.০০ বিলিয়ন";
+        followerEl.textContent = "১০০.০০ মিলিয়ন";
       }
     }
 
