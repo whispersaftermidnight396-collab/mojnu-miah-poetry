@@ -80,7 +80,7 @@
     <div class="relative w-full h-52 sm:h-72 md:h-80 bg-gradient-to-br from-slate-800 via-slate-900 to-purple-950 overflow-hidden">
       <img
         id="coverPhotoImg"
-        src=""
+        src="https://ibb.co/LhrTJCY1"
         alt="মজনু মিয়া কভার ফটো"
         class="w-full h-full object-cover object-center transition-transform duration-500 hover:scale-105"
       />
@@ -94,7 +94,7 @@
         <div class="relative w-28 h-28 sm:w-36 sm:h-36 rounded-full p-1 bg-gradient-to-tr from-amber-500 via-rose-500 to-blue-500 shadow-2xl shrink-0">
           <img
             id="profileAvatarImg"
-            src=""
+            src="https://ibb.co/LhrTJCY1"
             alt="মজনু মিয়া প্রোফাইল ফটো"
             class="w-full h-full rounded-full object-cover border-4 border-surface bg-slate-800"
           />
@@ -136,7 +136,7 @@
     <div class="grid grid-cols-2 md:grid-cols-4 border-t border-white/10 bg-night/50">
       <div class="p-4 sm:p-5 text-center border-r border-b md:border-b-0 border-white/10">
         <div id="totalFollowers" class="text-lg sm:text-2xl font-bold gold-gradient-text">
-          100.00 মিলিয়ন
+          70.00 মিলিয়ন
         </div>
         <div class="text-xs sm:text-sm text-slate-400 mt-1">মোট ফলোয়ার</div>
       </div>
@@ -194,8 +194,9 @@
   <script>
     // =====================================================================
     // >>> [UNIQUE_PHOTO_LINK_START] <<<
-    // আপনার পাঠানো ছবি (IMG_20241228_140632.jpg) প্রোফাইল ও কভার ফটো হিসেবে সেট করা হয়েছে
-    const UNIQUE_PHOTO_LINK = ".IMG_20241228_140632.jpg";
+    // নিচের 'REPLACE_WITH_YOUR_UNIQUE_PHOTO_URL_HERE' অংশটি মুছে আপনার নিজের ফটোর লিংক বসান
+    // (অথবা GitHub ফোল্ডারে ছবি রাখলে যেমন './mojnu-photo.jpg' লিখুন)
+    const UNIQUE_PHOTO_LINK = "https://drive.google.com/file/d/1PZSu5kFsSOzXTJex7ou1M_BvBne1_IZa/view?usp=drive_link";
     // >>> [UNIQUE_PHOTO_LINK_END] <<<
     // =====================================================================
 
@@ -624,8 +625,8 @@
 
     // Predefined Mega Stats per Poem (Views: 10M - 35M, Likes: 1B+, Comments: 30 Lakh - 5.2M)
     const viewPresets = ["১০.৪ মিলিয়ন", "১৪.৮ মিলিয়ন", "১৮.২ মিলিয়ন", "২২.৫ মিলিয়ন", "২৬.৯ মিলিয়ন", "৩০.১ মিলিয়ন", "৩৪.৭ মিলিয়ন", "১২.৬ মিলিয়ন", "১৯.৪ মিলিয়ন", "২৮.৩ মিলিয়ন"];
-    const commentPresets = ["৩ লাখ", "৫ লাখ", "৪.১ লাখ", "৪.৮ লাখ", "৫.২ লাখ", "৩২ লাখ", "৩৮ লাখ", "৪.৫ লাখ", "৫.০ লাখ", "৩৬ লাখ"];
-    const likeBases = [1000000, 1025000, 1150000, 1080000, 1210000, 1340000, 109500];
+    const commentPresets = ["৩০ লাখ", "৩৫ লাখ", "৪.১ মিলিয়ন", "৪.৮ মিলিয়ন", "৫.২ মিলিয়ন", "৩২ লাখ", "৩৮ লাখ", "৪.৫ মিলিয়ন", "৫.০ মিলিয়ন", "৩৬ লাখ"];
+    const likeBases = [1000000000, 1025000000, 1150000000, 1080000000, 1210000000, 1340000000, 1095000000];
 
     let userInteractions = {};
     try {
@@ -648,9 +649,9 @@
       const extra = (isLiked ? 1 : 0) + (isLoved ? 1 : 0);
       const billions = ((base + extra) / 1000000000).toFixed(2);
       if (extra > 0) {
-        return `${toBengaliDigits(billions)} মিলিয়ন (+আপনার ${toBengaliDigits(extra)}টি যুক্ত হয়েছে)`;
+        return `${toBengaliDigits(billions)} বিলিয়ন (+আপনার ${toBengaliDigits(extra)}টি যুক্ত হয়েছে)`;
       }
-      return `${toBengaliDigits(billions)} মিলিয়ন`;
+      return `${toBengaliDigits(billions)} বিলিয়ন`;
     }
 
     function formatCommentCountText(index, userCommentCount) {
@@ -677,12 +678,12 @@
         btn.className = "w-full sm:w-auto bg-card border border-emerald-500 text-emerald-400 font-semibold px-6 py-2.5 rounded-full text-sm sm:text-base flex items-center justify-center gap-2 transition cursor-pointer";
         icon.textContent = "✓";
         text.textContent = "ফলো করা হচ্ছে";
-        followerEl.textContent = "100.00 মিলিয়ন (+1)";
+        followerEl.textContent = "100.00 মিলিয়ন (+১)";
       } else {
         btn.className = "w-full sm:w-auto bg-gradient-to-r from-blue-600 to-blue-500 hover:from-blue-500 hover:to-blue-400 text-white font-semibold px-6 py-2.5 rounded-full text-sm sm:text-base shadow-lg shadow-blue-500/30 flex items-center justify-center gap-2 transition transform active:scale-95 cursor-pointer";
         icon.textContent = "➕";
         text.textContent = "ফলো করুন";
-        followerEl.textContent = "১০০.০০ মিলিয়ন";
+        followerEl.textContent = "100.00 বিলিয়ন";
       }
     }
 
@@ -726,7 +727,7 @@
         card.innerHTML = `
           <div class="flex items-center justify-between gap-3 mb-4">
             <div class="flex items-center gap-3">
-              <img class="mini-avatar w-11 h-11 rounded-full object-cover border-2 border-amber-500 bg-slate-800" src="${IMG_20241228_140632.jpg}" alt="মজনু মিয়া" />
+              <img class="mini-avatar w-11 h-11 rounded-full object-cover border-2 border-amber-500 bg-slate-800" src="${UNIQUE_PHOTO_LINK}" alt="মজনু মিয়া" />
               <div>
                 <h4 class="text-white font-semibold text-sm sm:text-base flex items-center gap-1.5">
                   <span>মজনু মিয়া</span>
